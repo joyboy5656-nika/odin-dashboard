@@ -1,0 +1,23 @@
+<svg fill="#ffffff" xmlns="http://w3.org" viewBox="0 0 240 180" width="240" height="180">
+  <!-- Blue Background -->
+  <rect width="240" height="180" fill="none" />
+
+  <!-- Left Person -->
+  <g fill="#ffffff">
+    <circle cx="88" cy="78" r="14" />
+    <path d="M62 126 C62 108, 72 99, 88 99 C93 99, 98 100, 102 102 C95 107, 91 115, 90 126 Z" />
+  </g>
+
+  <!-- Right Person -->
+  <g fill="#ffffff">
+    <circle cx="152" cy="78" r="14" />
+    <path d="M178 126 C178 108, 168 99, 152 99 C147 99, 142 100, 138 102 C145 107, 149 115, 150 126 Z" />
+  </g>
+
+  <!-- Center Person (Foreground) -->
+  <g fill="#ffffff">
+    <circle cx="120" cy="68" r="17" />
+    <path d="M89 126 C89 104, 101 93, 120 93 C139 93, 151 104, 151 126 Z" />
+  </g>
+</svg>
+
