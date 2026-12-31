@@ -1,11 +1,38 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="modern-normalize.css" />
+    <link rel="stylesheet" href="josh.css" />
+    <link rel="stylesheet" href="style.css" />
+    <title>DashBoard</title>
+  </head>
+  <body>
+    <div class="grid_container">
+      <div class="side_bar"></div>
+      <div class="header">
+        <div class="search_bar">
+          <img src="./images/icons-dark/search.svg" alt="search_icon" />
+          <input class="search_input" type="text" placeholder="hello,world!" />
+        </div>
+        <div class="profile">
+          <img
+            class="bell_icon"
+            src="./images/icons-dark/notification.svg"
+            alt="bell_icon"
+          />
+          <div class="user_p">
+            <div class="ppic">
+              <p style="display: flex; justify-content: center">R J</p>
+            </div>
+            <div class="id_name" style="padding-left: 8px; color: inherit">
+              <h4>Jayanthan R</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="main"></div>
+    </div>
+  </body>
 </html>
