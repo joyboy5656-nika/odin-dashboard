@@ -2,8 +2,6 @@
 
 A static dashboard layout built as part of [The Odin Project](https://www.theodinproject.com/) curriculum to practice modern CSS Grid layouts.
 
-![Dashboard preview](images/dashboard-project.png)
-
 ## Overview
 
 This project recreates the structure of an admin dashboard using semantic HTML and CSS. It includes a sidebar, search header, project cards, announcements, trending users, and action buttons.
